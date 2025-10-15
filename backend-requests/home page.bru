@@ -1,0 +1,36 @@
+meta {
+  name: home page
+  type: graphql
+  seq: 3
+}
+
+post {
+  url: https://hdtcadmin.theportal.help/graphql
+  body: graphql
+  auth: bearer
+}
+
+auth:bearer {
+  token: hdMqiUcBEYODhwZOOs0mlYWjLAzZTfbG
+}
+
+body:graphql {
+  {
+    home_page {
+      hero_title_ar
+      hero_title_en
+      hero_subtitle_ar
+      hero_subtitle_en
+      hero_image {id}
+      about_title_ar
+      about_title_en
+      about_description_ar
+      about_description_en
+      about_image_one {id}
+      about_image_two {id}
+    }
+    metrics {
+      metrics 
+    }
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "navigation": {
+    "language": "ع",
+    "login": "تسجيل الدخول",
+    "subscribe": "أشترك الأن",
+    "search": "ابحث ماذا تتعلم؟",
+    "home": "الرئيسية",
+    "courses": "الدورات",
+    "instructors": "المحاضرين",
+    "dashboard": "لوحة التحكم",
+    "about": "من نحن",
+    "contact": "تواصل معنا",
+    "userMenu": {
+      "settings": "الإعدادات"
+    }
+  },
+  "dashboard": {
+    "openMenu": "افتح القائمة",
+    "toggleSidebar": "تبديل الشريط الجانبي",
+    "close": "إغلاق",
+    "sidebarDock": "موضع الشريط الجانبي",
+    "left": "يسار",
+    "right": "يمين"
+  },
+  "home": {
+    "hero": {
+      "title": "نمِّي مهاراتك... واصنع بصماتك",
+      "freeTrial": "احصل علي تجربة مجانية",
+      "startNow": "ابدأ الآن",
+      "onlineCourses": "دورات أونلاين",
+      "videoCourses": "كورسات فيديو",
+      "tutors": "محاضرين"
+    },
+    "stats": {
+      "trainingCourses": "دورة تدريبية",
+      "monthlyVisitors": "زائر شهريا",
+      "certifiedTrainers": "مدرب معتمد"
+    },
+    "programs": {
+      "title": "البرامج التعليمية",
+      "discoverMore": "اكتشف المزيد",
+      "media": "الاعلام",
+      "marketing": "تسويق",
+      "entrepreneurship": "ريادة الاعمال",
+      "it": "تكنولوجيا المعلومات",
+      "law": "قانون و حقوق",
+      "leadership": "القيادة و الادارة",
+      "course": "دورة",
+      "courses": "دورات"
+    },
+    "becomeTrainer": {
+      "title": "كن مدربا",
+      "description": "هل ترغب في الانضمام إلى فريقنا كمدرب؟ كن جزءا من مجتمعنا وساعد الآخرين للنمو مدربا معنا.",
+      "startNow": "ابدأ الآن",
+      "learnMore": "تعرف أكثر"
+    }
+  },
+  "courses": {
+    "title": "جميع الدورات",
+    "filter": "تصفية",
+    "applyFilter": "تطبيق التصفية",
+    "price": "السعر",
+    "from": "من",
+    "to": "إلى",
+    "rating": "التقييم",
+    "duration": "المدة",
+    "hours": "ساعات",
+    "minutes": "دقيقة",
+    "level": "المستوى",
+    "beginner": "مبتدئ",
+    "intermediate": "متوسط",
+    "advanced": "متقدم",
+    "language": "اللغة",
+    "arabic": "العربية",
+    "english": "الإنجليزية",
+    "hour": "ساعة",
+    "student": "طالب",
+    "students": "طلاب"
+  },
+  "instructors": {
+    "title": "محاضرونا",
+    "searchPlaceholder": "البحث عن محاضر...",
+    "viewProfile": "عرض الملف الشخصي",
+    "courses": "دورات",
+    "students": "طلاب",
+    "experience": "سنوات خبرة",
+    "certifiedInstructor": "محاضر معتمد",
+    "trainingCourse": "دورة تدريبية",
+    "registeredStudent": "طالب مسجل",
+    "satisfactionRate": "معدل الرضا",
+    "aboutInstructor": "عن الخبير",
+    "trainingCourses": "الدورات التدريبية",
+    "subscribeNow": "أشترك الآن",
+    "viewCourse": "عرض الدورة",
+    "rating": "تقييم",
+    "totalStudents": "إجمالي الطلاب",
+    "totalCourses": "إجمالي الدورات"
+  },
+  "categories": {
+    "title": "الفئات",
+    "allCourses": "جميع الدورات",
+    "filterBy": "تصفية حسب",
+    "level": "المستوى",
+    "duration": "المدة",
+    "price": "السعر",
+    "rating": "التقييم",
+    "instructor": "المدرب",
+    "sort": "ترتيب حسب",
+    "search": "البحث",
+    "noCoursesFound": "لم يتم العثور على دورات",
+    "showingResults": "عرض النتائج",
+    "of": "من",
+    "courses": "دورة",
+    "free": "مجاني",
+    "paid": "مدفوع",
+    "newest": "الأحدث",
+    "oldest": "الأقدم",
+    "highestRated": "الأعلى تقييماً",
+    "lowestPrice": "أقل سعر"
+  },
+  "footer": {
+    "categories": "الأقسام",
+    "pages": "الصفحات",
+    "aboutUs": "من نحن",
+    "contact": "التواصل",
+    "terms": "الشروط والأحكام",
+    "privacy": "سياسة الخصوصية",
+    "social": "وسائل التواصل الإجتماعى",
+    "rights": "© 2023 HDTCon. جميع الحقوق محفوظة."
+  },
+  "signup": {
+    "title": "إنشاء حساب",
+    "subtitle": "اختر أفضل طريقة لإنشاء حساب لك",
+    "welcome": "مرحبا بك في HDTCON",
+    "google": "المتابعة بواسطة جوجل",
+    "facebook": "المتابعة بواسطة فيسبوك",
+    "phone": "المتابعة بواسطة رقم الهاتف",
+    "or": "أو",
+    "emailLabel": "البريد الإلكتروني",
+    "emailPlaceholder": "ادخل بريدك الالكتروني",
+    "passwordLabel": "كلمة المرور",
+    "passwordPlaceholder": "ادخل كلمة المرور",
+    "confirmPasswordLabel": "تأكيد كلمة المرور",
+    "confirmPasswordPlaceholder": "أكد كلمة المرور",
+    "firstNameLabel": "الاسم الأول (اختياري)",
+    "firstNamePlaceholder": "ادخل اسمك الأول",
+    "lastNameLabel": "الاسم الأخير (اختياري)",
+    "lastNamePlaceholder": "ادخل اسمك الأخير",
+    "submit": "إنشاء حساب",
+    "existingAccount": "هل لديك حساب؟",
+    "signIn": "تسجيل الدخول هنا",
+    "signingUp": "جاري إنشاء الحساب...",
+    "error": "فشل في التسجيل. حاول مرة أخرى.",
+    "success": "تم إنشاء الحساب بنجاح!"
+  },
+  "signin": {
+    "title": "تسجيل الدخول",
+    "subtitle": "أهلا بعودتك! اختر أفضل طريقة لتسجيل الدخول",
+    "welcome": "مرحبا بعودتك إلى HDTCON",
+    "google": "المتابعة بواسطة جوجل",
+    "facebook": "المتابعة بواسطة فيسبوك",
+    "phone": "المتابعة بواسطة رقم الهاتف",
+    "or": "أو",
+    "emailLabel": "البريد الإلكتروني / اسم المستخدم",
+    "emailPlaceholder": "ادخل بريدك الالكتروني",
+    "passwordLabel": "كلمة المرور",
+    "passwordPlaceholder": "ادخل كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "submit": "تسجيل الدخول",
+    "noAccount": "ليس لديك حساب؟",
+    "signUp": "إنشاء حساب هنا",
+    "signingIn": "جاري تسجيل الدخول...",
+    "error": "فشل في تسجيل الدخول. حاول مرة أخرى.",
+    "success": "أهلا بعودتك!"
+  },
+  "subscribe": {
+    "title": "تفاصيل الدفع",
+    "subtitle": "اختار الطريقة الافضل لك",
+    "paymentDetails": "تفاصيل الدفع",
+    "quarterlyPlan": "الباقة الربع سنوية",
+    "planDescription": "احصل على 3 أشهر بسعر 2",
+    "studentSummary": "ملخص الطالب",
+    "quarterlyPrice": "الباقة الربع السنوية",
+    "priceDetails": "احصل على 3 أشهر بسعر 2",
+    "quarterlyAmount": "600 جنيه",
+    "quarterlyDiscount": "الباقة الربع السنوية بخصم 33%",
+    "discountAmount": "200 جنيه",
+    "total": "إجمالي المستحق",
+    "totalAmount": "600 جنيه",
+    "renewalInfo": "التجديد التلقائي في ١٨ سبتمبر ٢٠٢٥. يمكنك الإلغاء في أي وقت.",
+    "processPayment": "متابعة الدفع",
+    "subscribeTitle": "اشترك في HDTCON",
+    "registrationInfo": "تم تسجيل الدخول بالبريد الإلكتروني",
+    "emailInfo": "mina@gmail.com",
+    "creditCard": "بطاقة ائتمان/خصم مباشر",
+    "fawryPay": "ادفع نقداً مع فوري",
+    "electronicWallet": "ادفع بأي محفظة إلكترونية",
+    "invoicePayment": "الدفع باستخدام فاتورة"
+  },
+  "trainerForm": {
+    "title": "طلب انضمام كمدرب",
+    "description": "املأ النموذج التالي للتقديم كمدرب في منصة HDTCON. سنراجع طلبك ونتواصل معك قريباً.",
+    "fields": {
+      "fullName": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "phone": "رقم الهاتف",
+      "specialization": "التخصص",
+      "experience": "الخبرة العملية",
+      "education": "المؤهلات العلمية",
+      "motivation": "دافعك للانضمام",
+      "portfolio": "الموقع الشخصي أو أعمال سابقة"
+    },
+    "placeholders": {
+      "fullName": "أدخل اسمك الكامل",
+      "email": "أدخل بريدك الإلكتروني",
+      "phone": "أدخل رقم هاتفك",
+      "specialization": "مثال: التسويق الرقمي، البرمجة، إدارة الأعمال",
+      "experience": "اكتب عن خبرتك العملية وسنوات الخبرة في مجال التدريب",
+      "education": "اذكر مؤهلاتك العلمية والشهادات المهنية",
+      "motivation": "اشرح لماذا تريد الانضمام كمدرب في HDTCON",
+      "portfolio": "رابط موقعك الشخصي أو نماذج من أعمالك السابقة"
+    },
+    "buttons": {
+      "submit": "إرسال الطلب",
+      "submitting": "جاري الإرسال...",
+      "cancel": "إلغاء"
+    },
+    "submitSuccess": "تم إرسال طلبك بنجاح! سنراجعه ونتواصل معك قريباً.",
+    "submitError": "حدث خطأ في إرسال الطلب. يرجى المحاولة مرة أخرى."
+  },
+  "bundles": {
+    "title": "حزم التعلم الخاصة بي",
+    "description": "إدارة ومتابعة حزم الدورات التدريبية التي قمت بشرائها",
+    "stats": {
+      "activeBundles": "الحزم النشطة",
+      "totalCourses": "إجمالي الدورات",
+      "learningHours": "ساعات التعلم"
+    },
+    "bundleCard": {
+      "instructor": "المدرب:",
+      "category": "الفئة:",
+      "courses": "عدد الدورات:",
+      "coursesUnit": "دورات",
+      "totalHours": "إجمالي الساعات:",
+      "hoursUnit": "ساعة",
+      "purchased": "تم الشراء",
+      "active": "نشط",
+      "overallProgress": "التقدم الإجمالي:",
+      "continueLeaning": "متابعة التعلم"
+    },
+    "emptyState": {
+      "title": "لا توجد حزم مشتراة",
+      "description": "ابدأ رحلة التعلم الخاصة بك عن طريق شراء حزمة تعليمية",
+      "browseBundles": "تصفح الحزم"
+    },
+    "quickActions": {
+      "title": "إجراءات سريعة",
+      "searchBundles": "البحث عن حزم",
+      "downloadMaterials": "تحميل المواد",
+      "rateBundles": "تقييم الحزم",
+      "share": "مشاركة"
+    },
+    "deadline": {
+      "timeRemaining": "الوقت المتبقي",
+      "deadlineExpired": "انتهت المهلة",
+      "days": "يوم",
+      "hours": "ساعة",
+      "minutes": "دقيقة",
+      "seconds": "ثانية"
+    }
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "subtitle": "نظرة عامة على حسابك وتقدمك التعليمي",
+    "myProgress": "تقدمي",
+    "completedCourses": "الدورات المكتملة",
+    "inProgress": "قيد التقدم",
+    "certificates": "الشهادات",
+    "quickActions": "إجراءات سريعة",
+    "continueLearning": "متابعة التعلم",
+    "browseCourses": "تصفح الدورات",
+    "editProfile": "تعديل الملف الشخصي",
+    "certificateVerification": "تحقق من الشهادة",
+    "verifyDescription": "التحقق من الشهادات. يرجى إدخال معرف الشهادة في هذا الحقل والنقر على التحقق.",
+    "verifyCertificate": "تحقق من الشهادة",
+    "recentActivity": "النشاط الأخير",
+    "completedLesson": "تم إكمال درس",
+    "courseTitle": "دورة التسويق الرقمي",
+    "timeAgo": "منذ ساعتين",
+    "earnedCertificate": "حصلت على شهادة",
+    "advancedCourse": "دورة متقدمة في البرمجة",
+    "daysAgo": "منذ 3 أيام",
+    "enrolledCourse": "التحقت بدورة جديدة",
+    "newCourse": "دورة إدارة المشاريع",
+    "weekAgo": "منذ أسبوع"
+  },
+  "certVerify": {
+    "title": "تحقق من الشهادة",
+    "description": "التحقق من صحة الشهادات الصادرة من منصة HDTCON. أدخل رقم الشهادة للتحقق من صحتها.",
+    "backToDashboard": "العودة إلى لوحة التحكم",
+    "verificationForm": "نموذج التحقق",
+    "certificateIdLabel": "رقم الشهادة",
+    "certificateIdPlaceholder": "أدخل رقم الشهادة (مثال: 19322)",
+    "verify": "التحقق",
+    "verifying": "جاري التحقق...",
+    "reset": "إعادة تعيين",
+    "certificateValid": "شهادة صالحة",
+    "certificateInvalid": "شهادة غير صالحة",
+    "validCertificate": "تم التحقق من صحة الشهادة. هذه شهادة أصلية صادرة من منصة HDTCON.",
+    "invalidCertificate": "لم يتم العثور على هذه الشهادة في قاعدة بياناتنا أو أن الرقم المدخل غير صحيح.",
+    "certificateDetails": "تفاصيل الشهادة",
+    "studentName": "اسم الطالب",
+    "courseName": "اسم الدورة",
+    "instructor": "المدرب",
+    "issueDate": "تاريخ الإصدار",
+    "howToFind": "كيفية العثور على رقم الشهادة",
+    "helpPoint1": "ابحث عن الرقم المكون من 5 أرقام في أسفل الشهادة",
+    "helpPoint2": "تأكد من إدخال الرقم بدون مسافات أو رموز إضافية",
+    "helpPoint3": "في حالة عدم وجود رقم، تواصل مع الدعم الفني"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "subtitle": "إدارة الإعدادات الشخصية ومعلومات الملف الشخصي",
+    "tabs": {
+      "personalInfo": "المعلومات الأساسية",
+      "skills": "المهارات",
+      "knowMore": "اعرف أكثر"
+    },
+    "personal": {
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "birthDate": "تاريخ الميلاد",
+      "phone": "الهاتف",
+      "language": "اللغة",
+      "languageOptions": {
+        "arabic": "عربية",
+        "english": "English"
+      },
+      "timezone": "المنطقة الزمنية",
+      "country": "الدولة",
+      "countryOptions": {
+        "uae": "الإمارات العربية المتحدة",
+        "saudi": "السعودية",
+        "egypt": "مصر"
+      },
+      "notificationSettings": {
+        "title": "إعدادات الإشعارات",
+        "emailNotifications": "دعم الإشعارات",
+        "browserNotifications": "الإشعارات في المتصفح بريد الإلكتروني",
+        "personalFileDownload": "تحميل رسائل الملف الشخصي"
+      },
+      "save": "حفظ",
+      "cancel": "إلغاء"
+    },
+    "skills": {
+      "title": "المهارات",
+      "description": "اختار مواضيع المهارات التي تريد الطالب في اكتساب الخبرات المتعلقة بها. بناءا على ذلك، سنفضل ايضا مواصيع أخرى ذات صلة",
+      "categories": {
+        "media": "الإعلام",
+        "marketing": "تسويق",
+        "education": "التعليم",
+        "technology": "تكنولوجيا وهندسة",
+        "law": "قانون وحقوق",
+        "leadership": "القيادة والإدارة"
+      },
+      "skills": {
+        "media": {
+          "design": "برامج التصميم",
+          "photography": "التصوير",
+          "videoEditing": "مونتاج الفيديو",
+          "journalism": "الصحافة"
+        },
+        "marketing": {
+          "digitalMarketing": "التسويق الرقمي",
+          "socialMedia": "وسائل التواصل الاجتماعي",
+          "contentMarketing": "تسويق المحتوى",
+          "seo": "تحسين محركات البحث"
+        },
+        "education": {
+          "teaching": "طرق التدريس",
+          "training": "التدريب",
+          "curriculum": "تطوير المناهج",
+          "assessment": "التقييم"
+        },
+        "technology": {
+          "programming": "البرمجة",
+          "webDevelopment": "تطوير المواقع",
+          "dataAnalysis": "تحليل البيانات",
+          "cybersecurity": "أمن المعلومات"
+        },
+        "law": {
+          "corporateLaw": "قانون الشركات",
+          "contracts": "العقود",
+          "litigation": "التقاضي",
+          "compliance": "الامتثال"
+        },
+        "leadership": {
+          "teamManagement": "إدارة الفرق",
+          "projectManagement": "إدارة المشاريع",
+          "strategicPlanning": "التخطيط الاستراتيجي",
+          "changeManagement": "إدارة التغيير"
+        }
+      },
+      "selectedSkills": "المهارات المختارة",
+      "saveSkills": "حفظ المهارات",
+      "cancel": "إلغاء"
+    },
+    "knowMore": {
+      "title": "اعرف أكثر",
+      "description": "إضافة تعليم جديد",
+      "education": {
+        "title": "التعليم",
+        "addNew": "إضافة تعليم",
+        "degree": "درجة التعليم الخاصة بك في سطر واحد",
+        "degreePlaceholder": "مثال: دكتوراه في الهندسة من جامعة هرفن",
+        "institution": "المؤسسة",
+        "institutionPlaceholder": "اسم الجامعة أو المعهد",
+        "year": "سنة التخرج",
+        "yearPlaceholder": "2020",
+        "description": "وصف موجز",
+        "descriptionPlaceholder": "اذكر أهم المواد أو الإنجازات في هذه المرحلة"
+      },
+      "experience": {
+        "title": "الخبرات",
+        "addNew": "إضافة خبرة",
+        "position": "المنصب",
+        "positionPlaceholder": "مثال: مهندس برمجيات",
+        "company": "الشركة",
+        "companyPlaceholder": "اسم الشركة أو المنظمة",
+        "startYear": "سنة البداية",
+        "startYearPlaceholder": "2018",
+        "endYear": "سنة الانتهاء",
+        "endYearPlaceholder": "2022 أو حتى الآن",
+        "description": "وصف المهام والإنجازات",
+        "descriptionPlaceholder": "اذكر أهم مهامك وإنجازاتك في هذا المنصب"
+      },
+      "saveInfo": "حفظ المعلومات",
+      "cancel": "إلغاء"
+    }
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "markAllRead": "تحديد الكل كمقروء",
+    "markAsRead": "تحديد كمقروء",
+    "viewAll": "عرض جميع الإشعارات",
+    "noNotifications": "لا توجد إشعارات",
+    "close": "إغلاق",
+    "viewDetails": "عرض التفاصيل",
+    "additionalDetails": "تفاصيل إضافية",
+    "unreadNotification": "إشعار غير مقروء",
+    "timeAgo": {
+      "now": "الآن",
+      "minutesAgo": "منذ {count} دقيقة",
+      "hoursAgo": "منذ {count} ساعة",
+      "daysAgo": "منذ {count} يوم"
+    },
+    "priority": {
+      "urgent": "عاجل",
+      "high": "مهم",
+      "medium": "متوسط",
+      "low": "منخفض"
+    },
+    "types": {
+      "course_enrolled": "تسجيل في دورة",
+      "course_completed": "إكمال دورة",
+      "assignment_due": "موعد التسليم",
+      "payment_success": "نجح الدفع",
+      "payment_failed": "فشل الدفع",
+      "system_maintenance": "صيانة النظام",
+      "new_course_available": "دورة جديدة",
+      "discount_offer": "عرض خاص",
+      "general": "عام"
+    }
+  },
+  "reports": {
+    "title": "التقارير",
+    "description": "قم بتحميل التقارير التفصيلية للمؤسسة والموظفين والبرامج بصيغة Excel",
+    "download": "تحميل التقرير",
+    "generalReport": {
+      "title": "التقرير الشامل",
+      "description": "تقرير شامل يحتوي على إحصائيات جميع الجهات والموظفين"
+    },
+    "instructorReport": {
+      "title": "تقرير موظفين الجهة",
+      "description": "تقرير مفصل يحتوي على بيانات جميع موظفي الجهة وإحصائياتهم"
+    },
+    "courseReport": {
+      "title": "تقرير برامج الجهة",
+      "description": "تقرير مفصل يحتوي على بيانات جميع البرامج التدريبية"
+    },
+    "detailedReport": {
+      "title": "التقرير التفصيلي للجهة",
+      "description": "تقرير تفصيلي شامل يحتوي على جميع العمليات والأنشطة"
+    },
+    "employeeReport": {
+      "title": "تقرير الموظف",
+      "description": "تقرير تفصيلي لموظف محدد يشمل جميع أنشطته التدريبية"
+    },
+    "programReport": {
+      "title": "تقرير البرنامج التدريبي",
+      "description": "تقرير تفصيلي لبرنامج تدريبي محدد ومشاركيه"
+    },
+    "downloading": "جاري التحميل...",
+    "downloadError": "حدث خطأ في تحميل التقرير",
+    "features": {
+      "title": "معلومات التقرير:",
+      "excelFormat": "تنسيق Excel (.xlsx)",
+      "bilingualSupport": "دعم اللغة العربية والإنجليزية",
+      "realTimeData": "بيانات محدثة في الوقت الفعلي",
+      "statisticalSummary": "ملخص إحصائي شامل"
+    }
+  }
+}

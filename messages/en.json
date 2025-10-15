@@ -1,0 +1,514 @@
+{
+  "navigation": {
+    "language": "EN",
+    "login": "Login",
+    "subscribe": "Subscribe Now",
+    "search": "Search what to learn?",
+    "home": "Home",
+    "courses": "Courses",
+    "instructors": "Instructors",
+    "dashboard": "Dashboard",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "userMenu": {
+      "settings": "Settings"
+    }
+  },
+  "dashboard": {
+    "openMenu": "Open menu",
+    "toggleSidebar": "Toggle sidebar",
+    "close": "Close",
+    "sidebarDock": "Sidebar dock",
+    "left": "left",
+    "right": "right"
+  },
+  "home": {
+    "hero": {
+      "title": "Develop your skills... Make your mark",
+      "freeTrial": "Get a free trial",
+      "startNow": "Start Now",
+      "onlineCourses": "Online Courses",
+      "videoCourses": "Video Courses",
+      "tutors": "Tutors"
+    },
+    "stats": {
+      "trainingCourses": "Training Course",
+      "monthlyVisitors": "Monthly Visitor",
+      "certifiedTrainers": "Certified Trainer"
+    },
+    "programs": {
+      "title": "Educational Programs",
+      "discoverMore": "Discover More",
+      "media": "Media",
+      "marketing": "Marketing",
+      "entrepreneurship": "Entrepreneurship",
+      "it": "Information Technology",
+      "law": "Law & Rights",
+      "leadership": "Leadership & Management",
+      "course": "course",
+      "courses": "courses"
+    },
+    "becomeTrainer": {
+      "title": "Become a Trainer",
+      "description": "Do you want to join our team as a trainer? Be part of our community and help others grow with us as a trainer.",
+      "startNow": "Start Now",
+      "learnMore": "Learn More"
+    }
+  },
+  "courses": {
+    "title": "All Courses",
+    "filter": "Filter",
+    "applyFilter": "Apply Filter",
+    "price": "Price",
+    "from": "From",
+    "to": "To",
+    "rating": "Rating",
+    "duration": "Duration",
+    "hours": "hours",
+    "minutes": "minutes",
+    "level": "Level",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced",
+    "language": "Language",
+    "arabic": "Arabic",
+    "english": "English",
+    "hour": "hour",
+    "student": "student",
+    "students": "students"
+  },
+  "instructors": {
+    "title": "Our Instructors",
+    "searchPlaceholder": "Search for instructor...",
+    "viewProfile": "View Profile",
+    "courses": "courses",
+    "students": "students",
+    "experience": "years experience",
+    "certifiedInstructor": "Certified Instructor",
+    "trainingCourse": "Training Course",
+    "registeredStudent": "Registered Student",
+    "satisfactionRate": "Satisfaction Rate",
+    "aboutInstructor": "About the Expert",
+    "trainingCourses": "Training Courses",
+    "subscribeNow": "Subscribe Now",
+    "viewCourse": "View Course",
+    "rating": "rating",
+    "totalStudents": "Total Students",
+    "totalCourses": "Total Courses"
+  },
+  "categories": {
+    "title": "Categories",
+    "allCourses": "All Courses",
+    "filterBy": "Filter by",
+    "level": "Level",
+    "duration": "Duration",
+    "price": "Price",
+    "rating": "Rating",
+    "instructor": "Instructor",
+    "sort": "Sort by",
+    "search": "Search",
+    "noCoursesFound": "No courses found",
+    "showingResults": "Showing results",
+    "of": "of",
+    "courses": "courses",
+    "free": "Free",
+    "paid": "Paid",
+    "newest": "Newest",
+    "oldest": "Oldest",
+    "highestRated": "Highest Rated",
+    "lowestPrice": "Lowest Price"
+  },
+  "footer": {
+    "categories": "Categories",
+    "pages": "Pages",
+    "aboutUs": "About Us",
+    "contact": "Contact",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "social": "Social Media",
+    "rights": "© 2023 HDTCon. All rights reserved."
+  },
+  "signup": {
+    "title": "Sign Up",
+    "subtitle": "Choose the best way to sign up for you",
+    "welcome": "Welcome to HDTCON",
+    "google": "Continue with Google",
+    "facebook": "Continue with Facebook",
+    "phone": "Continue with phone number",
+    "or": "or",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Enter your email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "confirmPasswordLabel": "Confirm Password",
+    "confirmPasswordPlaceholder": "Confirm your password",
+    "firstNameLabel": "First Name (Optional)",
+    "firstNamePlaceholder": "Enter your first name",
+    "lastNameLabel": "Last Name (Optional)",
+    "lastNamePlaceholder": "Enter your last name",
+    "submit": "Create Account",
+    "existingAccount": "Already have an account?",
+    "signIn": "Sign in here",
+    "signingUp": "Creating account...",
+    "error": "Registration failed. Please try again.",
+    "success": "Account created successfully!"
+  },
+  "signin": {
+    "title": "Sign In",
+    "subtitle": "Welcome back! Choose the best way to sign in",
+    "welcome": "Welcome back to HDTCON",
+    "google": "Continue with Google",
+    "facebook": "Continue with Facebook",
+    "phone": "Continue with phone number",
+    "or": "or",
+    "emailLabel": "Email / Username",
+    "emailPlaceholder": "Enter your email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "forgotPassword": "Forgot password?",
+    "submit": "Sign In",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up here",
+    "signingIn": "Signing in...",
+    "error": "Sign in failed. Please try again.",
+    "success": "Welcome back!"
+  },
+  "subscribe": {
+    "title": "Payment Details",
+    "subtitle": "Choose the best payment method for you",
+    "paymentDetails": "Payment Details",
+    "quarterlyPlan": "Quarterly Plan",
+    "planDescription": "Get 3 months for the price of 2",
+    "studentSummary": "Student Summary",
+    "quarterlyPrice": "Quarterly Plan",
+    "priceDetails": "Get 3 months for the price of 2",
+    "quarterlyAmount": "600 EGP",
+    "quarterlyDiscount": "Quarterly Plan with 33% discount",
+    "discountAmount": "200 EGP",
+    "total": "Total Due",
+    "totalAmount": "600 EGP",
+    "renewalInfo": "Automatic renewal on September 18, 2025. You can cancel at any time.",
+    "processPayment": "Process Payment",
+    "subscribeTitle": "Subscribe to HDTCON",
+    "registrationInfo": "Registered with email",
+    "emailInfo": "mina@gmail.com",
+    "creditCard": "Credit/Debit Card",
+    "fawryPay": "Pay Cash with Fawry",
+    "electronicWallet": "Pay with Electronic Wallet",
+    "invoicePayment": "Pay with Invoice"
+  },
+  "trainerForm": {
+    "title": "Trainer Application",
+    "description": "Fill out the form below to apply as a trainer on the HDTCON platform. We will review your application and contact you soon.",
+    "fields": {
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "specialization": "Specialization",
+      "experience": "Work Experience",
+      "education": "Education & Qualifications",
+      "motivation": "Motivation to Join",
+      "portfolio": "Portfolio/Previous Work"
+    },
+    "placeholders": {
+      "fullName": "Enter your full name",
+      "email": "Enter your email address",
+      "phone": "Enter your phone number",
+      "specialization": "e.g. Digital Marketing, Programming, Business Management",
+      "experience": "Describe your work experience and years in training",
+      "education": "List your academic qualifications and professional certifications",
+      "motivation": "Explain why you want to join HDTCON as a trainer",
+      "portfolio": "Link to your website or examples of previous work"
+    },
+    "buttons": {
+      "submit": "Submit Application",
+      "submitting": "Submitting...",
+      "cancel": "Cancel"
+    },
+    "submitSuccess": "Your application has been submitted successfully! We will review it and contact you soon.",
+    "submitError": "An error occurred while submitting your application. Please try again."
+  },
+  "bundles": {
+    "title": "My Learning Bundles",
+    "description": "Manage and track your purchased course bundles",
+    "stats": {
+      "activeBundles": "Active Bundles",
+      "totalCourses": "Total Courses",
+      "learningHours": "Learning Hours"
+    },
+    "bundleCard": {
+      "instructor": "Instructor:",
+      "category": "Category:",
+      "courses": "Courses:",
+      "coursesUnit": "courses",
+      "totalHours": "Total Hours:",
+      "hoursUnit": "hours",
+      "purchased": "Purchased",
+      "active": "Active",
+      "overallProgress": "Overall Progress:",
+      "continueLeaning": "Continue Learning"
+    },
+    "emptyState": {
+      "title": "No Purchased Bundles",
+      "description": "Start your learning journey by purchasing a learning bundle",
+      "browseBundles": "Browse Bundles"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "searchBundles": "Search Bundles",
+      "downloadMaterials": "Download Materials",
+      "rateBundles": "Rate Bundles",
+      "share": "Share"
+    },
+    "deadline": {
+      "timeRemaining": "Time Remaining",
+      "deadlineExpired": "Deadline Expired",
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Min",
+      "seconds": "Sec"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your account and learning progress",
+    "myProgress": "My Progress",
+    "completedCourses": "Completed Courses",
+    "inProgress": "In Progress",
+    "certificates": "Certificates",
+    "quickActions": "Quick Actions",
+    "continueLearning": "Continue Learning",
+    "browseCourses": "Browse Courses",
+    "editProfile": "Edit Profile",
+    "certificateVerification": "Certificate Verification",
+    "verifyDescription": "Verify certificates. Please enter the certificate ID in this field and click verify.",
+    "verifyCertificate": "Verify Certificate",
+    "recentActivity": "Recent Activity",
+    "completedLesson": "Completed lesson",
+    "courseTitle": "Digital Marketing Course",
+    "timeAgo": "2 hours ago",
+    "earnedCertificate": "Earned certificate",
+    "advancedCourse": "Advanced Programming Course",
+    "daysAgo": "3 days ago",
+    "enrolledCourse": "Enrolled in new course",
+    "newCourse": "Project Management Course",
+    "weekAgo": "1 week ago"
+  },
+  "certVerify": {
+    "title": "Certificate Verification",
+    "description": "Verify the authenticity of certificates issued by HDTCON platform. Enter the certificate number to verify its validity.",
+    "backToDashboard": "Back to Dashboard",
+    "verificationForm": "Verification Form",
+    "certificateIdLabel": "Certificate Number",
+    "certificateIdPlaceholder": "Enter certificate number (e.g., 19322)",
+    "verify": "Verify",
+    "verifying": "Verifying...",
+    "reset": "Reset",
+    "certificateValid": "Valid Certificate",
+    "certificateInvalid": "Invalid Certificate",
+    "validCertificate": "Certificate verified successfully. This is an authentic certificate issued by HDTCON platform.",
+    "invalidCertificate": "This certificate was not found in our database or the entered number is incorrect.",
+    "certificateDetails": "Certificate Details",
+    "studentName": "Student Name",
+    "courseName": "Course Name",
+    "instructor": "Instructor",
+    "issueDate": "Issue Date",
+    "howToFind": "How to Find Certificate Number",
+    "helpPoint1": "Look for the 5-digit number at the bottom of the certificate",
+    "helpPoint2": "Make sure to enter the number without spaces or additional symbols",
+    "helpPoint3": "If no number is found, contact technical support"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your personal settings and profile information",
+    "tabs": {
+      "personalInfo": "Personal Information",
+      "skills": "Skills",
+      "knowMore": "Know More"
+    },
+    "personal": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "password": "Password",
+      "birthDate": "Birth Date",
+      "phone": "Phone Number",
+      "language": "Language",
+      "languageOptions": {
+        "arabic": "العربية",
+        "english": "English"
+      },
+      "timezone": "Timezone",
+      "country": "Country",
+      "countryOptions": {
+        "uae": "United Arab Emirates",
+        "saudi": "Saudi Arabia",
+        "egypt": "Egypt"
+      },
+      "notificationSettings": {
+        "title": "Notification Settings",
+        "emailNotifications": "Email Notifications",
+        "browserNotifications": "Browser Notifications",
+        "personalFileDownload": "Personal File Download"
+      },
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "skills": {
+      "title": "Skills",
+      "description": "Select skill topics you want students to gain expertise in through your courses. We'll recommend other relevant topics accordingly.",
+      "categories": {
+        "media": "Media",
+        "marketing": "Marketing",
+        "education": "Education",
+        "technology": "Technology & Engineering",
+        "law": "Law & Rights",
+        "leadership": "Leadership & Management"
+      },
+      "skills": {
+        "media": {
+          "design": "Design Programs",
+          "photography": "Photography",
+          "videoEditing": "Video Editing",
+          "journalism": "Journalism"
+        },
+        "marketing": {
+          "digitalMarketing": "Digital Marketing",
+          "socialMedia": "Social Media",
+          "contentMarketing": "Content Marketing",
+          "seo": "Search Engine Optimization"
+        },
+        "education": {
+          "teaching": "Teaching Methods",
+          "training": "Training",
+          "curriculum": "Curriculum Development",
+          "assessment": "Assessment"
+        },
+        "technology": {
+          "programming": "Programming",
+          "webDevelopment": "Web Development",
+          "dataAnalysis": "Data Analysis",
+          "cybersecurity": "Cybersecurity"
+        },
+        "law": {
+          "corporateLaw": "Corporate Law",
+          "contracts": "Contracts",
+          "litigation": "Litigation",
+          "compliance": "Compliance"
+        },
+        "leadership": {
+          "teamManagement": "Team Management",
+          "projectManagement": "Project Management",
+          "strategicPlanning": "Strategic Planning",
+          "changeManagement": "Change Management"
+        }
+      },
+      "selectedSkills": "Selected Skills",
+      "saveSkills": "Save Skills",
+      "cancel": "Cancel"
+    },
+    "knowMore": {
+      "title": "Know More",
+      "description": "Add new education",
+      "education": {
+        "title": "Education",
+        "addNew": "Add Education",
+        "degree": "Describe your education degree in one line",
+        "degreePlaceholder": "e.g., PhD in Engineering from Harvard University",
+        "institution": "Institution",
+        "institutionPlaceholder": "University or institute name",
+        "year": "Graduation Year",
+        "yearPlaceholder": "2020",
+        "description": "Brief Description",
+        "descriptionPlaceholder": "Mention key subjects or achievements during this education"
+      },
+      "experience": {
+        "title": "Experience",
+        "addNew": "Add Experience",
+        "position": "Position",
+        "positionPlaceholder": "e.g., Software Engineer",
+        "company": "Company",
+        "companyPlaceholder": "Company or organization name",
+        "startYear": "Start Year",
+        "startYearPlaceholder": "2018",
+        "endYear": "End Year",
+        "endYearPlaceholder": "2022 or Present",
+        "description": "Job Description & Achievements",
+        "descriptionPlaceholder": "Describe your key responsibilities and achievements in this role"
+      },
+      "saveInfo": "Save Information",
+      "cancel": "Cancel"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all read",
+    "markAsRead": "Mark as read",
+    "viewAll": "View all notifications",
+    "noNotifications": "No notifications",
+    "close": "Close",
+    "viewDetails": "View Details",
+    "additionalDetails": "Additional Details",
+    "unreadNotification": "Unread notification",
+    "timeAgo": {
+      "now": "Now",
+      "minutesAgo": "{count}m ago",
+      "hoursAgo": "{count}h ago",
+      "daysAgo": "{count}d ago"
+    },
+    "priority": {
+      "urgent": "Urgent",
+      "high": "High Priority",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "types": {
+      "course_enrolled": "Course Enrollment",
+      "course_completed": "Course Completed",
+      "assignment_due": "Assignment Due",
+      "payment_success": "Payment Success",
+      "payment_failed": "Payment Failed",
+      "system_maintenance": "System Maintenance",
+      "new_course_available": "New Course",
+      "discount_offer": "Special Offer",
+      "general": "General"
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "description": "Download detailed reports for organizations, employees, and programs in Excel format",
+    "download": "Download Report",
+    "generalReport": {
+      "title": "General Report",
+      "description": "Comprehensive report containing statistics for all organizations and employees"
+    },
+    "instructorReport": {
+      "title": "Organization Employees Report",
+      "description": "Detailed report containing all organization employees data and statistics"
+    },
+    "courseReport": {
+      "title": "Organization Programs Report",
+      "description": "Detailed report containing all training programs data"
+    },
+    "detailedReport": {
+      "title": "Detailed Organization Report",
+      "description": "Comprehensive detailed report containing all operations and activities"
+    },
+    "employeeReport": {
+      "title": "Employee Report",
+      "description": "Detailed report for a specific employee including all training activities"
+    },
+    "programReport": {
+      "title": "Training Program Report",
+      "description": "Detailed report for a specific training program and its participants"
+    },
+    "downloading": "Downloading...",
+    "downloadError": "Error downloading report",
+    "features": {
+      "title": "Report Information:",
+      "excelFormat": "Excel format (.xlsx)",
+      "bilingualSupport": "Arabic and English language support",
+      "realTimeData": "Real-time updated data",
+      "statisticalSummary": "Comprehensive statistical summary"
+    }
+  }
+}
